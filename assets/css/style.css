@@ -924,7 +924,7 @@
 
   .hero__note {
     margin-top: var(--sp-xs);
-    font-size: var(--fs-xs);
+    font-size: var(--fs-sm);
     color: var(--text-muted);
   }
 
