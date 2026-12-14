@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vf-psychology.nl/sitemap.xml
+Sitemap: https://www.vfpsychology.com/sitemap.xml
