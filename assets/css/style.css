@@ -1874,6 +1874,7 @@
   }
 
   .page-header__title { max-width: 20ch; }
+  @media (min-width: 900px) { .page-header__title { max-width: none; } }
 
   .page-header__lede {
     max-width: var(--measure);
