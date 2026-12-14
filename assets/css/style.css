@@ -385,6 +385,9 @@
   /* A heading block that closes its section adds no extra space below it. */
   .section__head:last-child { margin-bottom: 0; }
 
+  /* Phones: a little less air between a section heading and what follows. */
+  @media (max-width: 899.98px) { .section__head { margin-bottom: var(--sp-md); } }
+
   .section__head--center {
     margin-inline: auto;
     text-align: center;
