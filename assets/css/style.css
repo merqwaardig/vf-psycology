@@ -383,6 +383,16 @@
     text-align: center;
   }
 
+  /* Desktop: headings run on one line where the container allows it; only
+     the body text under them keeps the reading measure. Phones and tablets
+     keep the narrower column. */
+  @media (min-width: 900px) {
+    .section__head { max-width: none; }
+    .section__head > p { max-width: var(--measure); }
+    .section__head--center > p { margin-inline: auto; }
+    .page-header__title { max-width: none; }
+  }
+
   .section__eyebrow {
     display: block;
     margin-bottom: var(--sp-xs);
