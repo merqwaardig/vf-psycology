@@ -382,6 +382,9 @@
     margin-bottom: var(--sp-lg);
   }
 
+  /* A heading block that closes its section adds no extra space below it. */
+  .section__head:last-child { margin-bottom: 0; }
+
   .section__head--center {
     margin-inline: auto;
     text-align: center;
