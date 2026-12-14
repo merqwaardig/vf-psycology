@@ -362,6 +362,10 @@
     padding-block: var(--section-y);
   }
 
+  /* Two sections in a row add up to a double gap; halve the top gap of the
+     second one so the rhythm stays even. */
+  .section + .section { padding-top: calc(var(--section-y) / 2); }
+
   .section--alt   { background-color: var(--bg-alt); }
   .section--tint  { background-color: var(--c-accent-100); }
   .section--invert {
