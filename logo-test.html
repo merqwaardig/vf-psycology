@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Logo test — old vs new</title>
+  <style>
+    :root { --bg: #FDFBF8; --ink: #3B5A49; --line: #DCE6DF; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+    .intro { padding: 1.25rem 1.5rem 0.5rem; }
+    .intro h1 { font-size: 1.1rem; margin: 0 0 0.25rem; }
+    .intro p { margin: 0; font-size: 0.9rem; opacity: 0.8; }
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 0; min-height: 80vh; }
+    .half { padding: 1.5rem; display: flex; flex-direction: column; gap: 2rem; }
+    .half + .half { border-left: 1px dashed var(--line); }
+    .label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.7; margin: 0; }
+    .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+    .bar img { height: 64px; width: auto; display: block; }
+    .bar .cta { font-size: 0.85rem; padding: 0.6rem 1rem; border-radius: 999px; background: var(--ink); color: #fff; }
+    .big img { height: 180px; width: auto; display: block; margin: 0 auto; }
+    .note { font-size: 0.85rem; opacity: 0.8; line-height: 1.5; margin: 0; }
+    @media (max-width: 720px) {
+      .compare { grid-template-columns: 1fr; }
+      .half + .half { border-left: 0; border-top: 1px dashed var(--line); }
+      .bar img { height: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="intro">
+    <h1>Logo test: oud en nieuw</h1>
+    <p>Links: huidig logo (vlinder). Rechts: nieuw logo van de klant (logo_VF.jpeg). Alleen ter beoordeling, niet gelinkt.</p>
+  </div>
+
+  <div class="compare">
+    <section class="half">
+      <p class="label">A — Oud logo (vlinder)</p>
+      <div class="bar">
+        <img src="assets/img/logo-vf-butterfly.png" alt="VF Psychology (oud logo)" width="900" height="379">
+        <span class="cta">Request a free call</span>
+      </div>
+      <div class="big">
+        <img src="assets/img/logo-vf-butterfly.png" alt="" width="900" height="379">
+      </div>
+      <p class="note">Transparante PNG. Past op de huidige achtergrond.</p>
+    </section>
+
+    <section class="half">
+      <p class="label">B — Nieuw logo (klant)</p>
+      <div class="bar">
+        <img src="assets/img/logo_VF.jpeg" alt="VF Psychology (nieuw logo)" width="1380" height="454">
+        <span class="cta">Request a free call</span>
+      </div>
+      <div class="big">
+        <img src="assets/img/logo_VF.jpeg" alt="" width="1380" height="454">
+      </div>
+      <p class="note">JPEG met crème achtergrond (geen transparantie). Op de site zie je dan mogelijk een lichte rechthoek; dat kan worden opgelost met een transparante PNG of SVG.</p>
+    </section>
+  </div>
+</body>
+</html>
